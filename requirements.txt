@@ -4,7 +4,7 @@ fairscale==0.4.4
 fonts
 font-roboto
 gfpgan
-gradio==3.4b3
+gradio==5.31.0
 invisible-watermark
 numpy
 omegaconf
@@ -14,7 +14,7 @@ pytorch_lightning
 realesrgan
 scikit-image>=0.19
 timm==0.4.12
-transformers==4.19.2
+transformers==4.53.0
 torch
 einops
 jsonmerge
